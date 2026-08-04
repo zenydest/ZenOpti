@@ -1,0 +1,36 @@
+# ===========================================================================
+#  ZenOpti - .gitignore
+#  Todo lo que ZenOpti genera vive en %ProgramData%\ZenOpti y por lo tanto
+#  queda fuera del repositorio por si solo. Esto cubre lo que pueda aparecer
+#  dentro de la carpeta del proyecto durante pruebas.
+# ===========================================================================
+
+# Salidas de ejecucion, por si alguien apunta -Path aca durante pruebas
+Backups/
+ChangeSets/
+Snapshots/
+Quarantine/
+Logs/
+*.log
+Informe_*.csv
+
+# Respaldos de registro y ledgers sueltos: pueden contener rutas, nombres de
+# equipo, GUID de adaptadores y otros datos del equipo de quien los genero.
+*.reg
+manifest.json
+quarantine-manifest.json
+Restore-ZenOptiBackup.ps1
+
+# Trazas de rendimiento (modulo de DPC latency, pendiente)
+*.etl
+
+# Editores
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
